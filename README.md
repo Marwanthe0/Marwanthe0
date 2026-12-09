@@ -26,7 +26,7 @@ marwan = {
         "total_problems" : "3000+",
         "codeforces_max" : 1497,
         "leetcode_max"   : 1739,
-        "codechef_max"   : 1678,
+        "codechef_max"   : 1683,
     },
     "currently_learning" : ["System Design", "ASP.NET Core", "Advanced DSA"],
     "open_to"    : "Software Engineering, ML Engineering, Backend Development",
@@ -99,11 +99,11 @@ Full-stack hotel management system with real-time analytics, booking lifecycle m
 
 | Platform | Max Rating | Problems Solved | Profile |
 |----------|-----------|-----------------|---------|
-| ![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=flat-square&logo=codeforces&logoColor=white) | **1497** | 950+ | [TheHackerBd](https://codeforces.com/profile/TheHackerBd) |
+| ![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=flat-square&logo=codeforces&logoColor=white) | **1497** | 1000+ | [TheHackerBd](https://codeforces.com/profile/TheHackerBd) |
 | ![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=flat-square&logo=codeforces&logoColor=white) | **1442** | 800+ | [Marwanthe0](https://codeforces.com/profile/Marwanthe0) |
 | ![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black) | **1739** (Top 11.52%) | 200+ | [Marwanthe0](https://leetcode.com/u/marwanthe0) |
 | ![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=flat-square&logo=codechef&logoColor=white) | **1678** | 350+ | [Marwanthe0](https://www.codechef.com/users/marwanthe0) |
-| ![VJudge](https://img.shields.io/badge/VJudge-007EC6?style=flat-square) | - | 580+ | [Marwanthe0](https://vjudge.net/user/Marwanthe0) |
+| ![VJudge](https://img.shields.io/badge/VJudge-007EC6?style=flat-square) | - | 650+ | [Marwanthe0](https://vjudge.net/user/Marwanthe0) |
 | ![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=flat-square&logo=geeksforgeeks&logoColor=white) | - | 220+ | [Marwanthe0](https://www.geeksforgeeks.org/profile/marwanthe0) |
 | ![CSES](https://img.shields.io/badge/CSES-1A5276?style=flat-square) | - | 100+ | [Marwanthe0](https://cses.fi/user/278406) |
 
@@ -143,7 +143,7 @@ Full-stack hotel management system with real-time analytics, booking lifecycle m
 - ![Grade](https://img.shields.io/badge/99.69%25-00d9ff?style=flat-square) **CSE Fundamentals** · Phitron, 9 months
 - ![Grade](https://img.shields.io/badge/90.63%25-00d9ff?style=flat-square) **Data Science & Machine Learning** · Phitron, 6 months
 - ![Champion](https://img.shields.io/badge/Champion-FFD700?style=flat-square) **JUST Intra-University Programming Contest 2025**
-- ![Runner-Up](https://img.shields.io/badge/Runner--Up-C0C0C0?style=flat-square) **JUST Farewell Programming Contest 2026**
+- ![Champion](https://img.shields.io/badge//Champion-FFD700?style=flat-square) **IEEE Computer Society Programming Contest 2026**
 
 ---
 
